@@ -71,7 +71,7 @@ if (
       }),
     { threshold: 0.1 },
   );
-  document.querySelectorAll(".proj, .client").forEach((el) => {
+  document.querySelectorAll(".proj, .client, .cw").forEach((el) => {
     el.classList.add("rv");
     io.observe(el);
   });

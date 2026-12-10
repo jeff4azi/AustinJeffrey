@@ -133,3 +133,25 @@ footer a{margin-right:1rem;text-decoration:none}
 
 /* screenshots open full size in an overlay (lightbox.js) */
 .shot{aspect-ratio:1902/993}
+
+/* client work page: full-width, one project per row */
+.cw-lede{padding:clamp(3rem,8vw,6rem) var(--gutter) clamp(2.25rem,5vw,3.5rem);border-bottom:1px solid var(--line)}
+.cw-lede h1{text-transform:none;margin:.5rem 0 1.5rem}
+.cw-lede .sub{margin-bottom:0}
+.cw{display:grid;gap:clamp(1.75rem,4vw,3.5rem);align-items:center;padding:clamp(2.75rem,6vw,5rem) var(--gutter);border-bottom:1px solid var(--line)}
+.cw-copy{display:grid;gap:.9rem;align-content:start}
+.cw-num{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.cw-title{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.05;letter-spacing:-.03em;margin:0}
+.cw-cat{color:var(--muted);font-size:.9rem}
+.cw-desc{color:var(--muted);font-size:1.02rem;max-width:44rem}
+.cw-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:1rem 1.5rem;border-top:1px solid var(--line);padding-top:1.25rem;margin-top:.25rem}
+.cw-facts dt{margin:0;color:var(--accent)}
+.cw-facts dd{margin:.25rem 0 0;font-size:.95rem;color:var(--white)}
+.cw-copy .tools{margin-top:0}
+.cw-copy .btn{justify-self:start;margin-top:.5rem}
+.cw-media:hover img{transform:scale(1.03)}
+@media (min-width:861px){
+.cw{grid-template-columns:1.1fr .9fr}
+.cw--flip .cw-media{order:2}
+.cw--flip .cw-copy{order:1}
+}
