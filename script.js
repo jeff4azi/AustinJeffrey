@@ -14,7 +14,7 @@ function setIntent(intent, { scroll = false } = {}) {
   buttons.forEach((b) =>
     b.setAttribute("aria-pressed", String(b.dataset.intent === intent)),
   );
-  hint.textContent = HINTS[intent];
+  if (hint) hint.textContent = HINTS[intent];
   try {
     sessionStorage.setItem("intent", intent);
   } catch (e) {}
