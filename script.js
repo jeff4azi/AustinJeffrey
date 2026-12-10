@@ -45,11 +45,13 @@ const links = document.getElementById("links");
 menuBtn.addEventListener("click", () => {
   const open = links.classList.toggle("open");
   menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.textContent = open ? "Close" : "Menu";
 });
 links.addEventListener("click", (e) => {
   if (e.target.tagName === "A") {
     links.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "Menu";
   }
 });
 
