@@ -3,33 +3,46 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jeffrey Austin — Web Developer &amp; Product Builder</title>
+    <title>JelloSys | Software Development &amp; Digital Products</title>
     <meta
       name="description"
-      content="Jeffrey Austin builds websites, web apps, and digital products from idea to launch."
+      content="JelloSys designs and develops modern software, web applications, digital platforms, and intelligent solutions that help businesses turn ideas into reality."
     />
+    <meta property="og:site_name" content="JelloSys" />
     <meta
       property="og:title"
-      content="Jeffrey Austin — Web Developer & Product Builder"
+      content="JelloSys | Software Development &amp; Digital Products"
     />
     <meta
       property="og:description"
-      content="Websites, web apps, and digital products built from idea to launch."
+      content="JelloSys designs and develops modern software, web applications, digital platforms, and intelligent solutions that help businesses turn ideas into reality."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://austinjeffrey.vercel.app/" />
+    <meta property="og:url" content="https://jellosys.vercel.app/" />
     <meta
       property="og:image"
-      content="https://austinjeffrey.vercel.app/assets/images/og-cover.png"
+      content="https://jellosys.vercel.app/assets/images/og-cover.png"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:image"
-      content="https://austinjeffrey.vercel.app/assets/images/og-cover.png"
+      content="https://jellosys.vercel.app/assets/images/og-cover.png"
     />
-    <link rel="canonical" href="https://austinjeffrey.vercel.app/" />
+    <link rel="canonical" href="https://jellosys.vercel.app/" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "JelloSys",
+        "alternateName": "JelloSystems",
+        "url": "https://jellosys.vercel.app/",
+        "logo": "https://jellosys.vercel.app/assets/icons/logo.svg",
+        "description": "JelloSys designs and develops modern software, web applications, digital platforms, and intelligent solutions that help businesses turn ideas into reality.",
+        "founder": { "@type": "Person", "name": "Jeffrey Austin" }
+      }
+    </script>
     <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
     <link
@@ -64,36 +77,38 @@
           height="28"
           alt=""
           onerror="this.remove()"
-        />Jeffrey Austin</a
+        />JelloSys</a
       >
       <button class="menu-btn" aria-expanded="false" aria-controls="links">
         Menu
       </button>
       <nav id="links" class="links" aria-label="Main">
-        <a href="#work">Work</a><a href="#about">About</a
-        ><a href="#process">Process</a><a href="#contact">Contact</a>
+        <a href="#work">Work</a><a href="#build">Services</a
+        ><a href="#process">Process</a><a href="#about">About</a
+        ><a href="#contact">Contact</a>
       </nav>
     </header>
 
     <section class="hero" id="top">
-      <h1>I build digital<br />products people<br />actually use.</h1>
+      <h1>Engineering digital<br />products that move<br />businesses forward.</h1>
       <p class="lede">
-        Websites, web apps, platforms, and digital products built from scratch —
-        from the first idea to something people can actually use.
+        JelloSys designs and engineers modern digital solutions, from powerful
+        web applications to intelligent platforms, helping businesses transform
+        ideas into products that deliver real value.
       </p>
       <div class="ask" role="group" aria-labelledby="ask-q">
         <p id="ask-q" class="label">What brings you here?</p>
         <button data-intent="hire" aria-pressed="false">
-          I want to hire you <span>→</span>
+          Hire JelloSys <span>→</span>
         </button>
         <button data-intent="work" aria-pressed="false">
-          I want to see your work <span>→</span>
+          See the work <span>→</span>
         </button>
         <button data-intent="dev" aria-pressed="false">
-          I'm a developer <span>→</span>
+          Technical details <span>→</span>
         </button>
         <button data-intent="curious" aria-pressed="true">
-          I'm just curious <span>→</span>
+          Just exploring <span>→</span>
         </button>
         <p class="hint" id="hint" aria-live="polite">
           Take the full tour, top to bottom.
@@ -104,11 +119,11 @@
     <main id="main">
       <!-- ========== OWN PRODUCTS ========== -->
       <section id="work" class="sec" data-rel="work curious">
-        <p class="label">Own products</p>
-        <h2 class="big">Things I've<br />actually built.</h2>
+        <p class="label">Our products</p>
+        <h2 class="big">Products we've<br />actually built.</h2>
         <p class="sub">
-          Not tutorial projects. Not concepts sitting in Figma. Real products
-          built to solve real problems.
+          Real products built to solve real problems. Not tutorials, not
+          concepts that never shipped.
         </p>
 
         <!-- To add screenshots: drop files in assets/images/ and they replace the placeholder. -->
@@ -134,7 +149,7 @@
           <p>
             A university-focused CBT and study platform built around helping
             students prepare for exams. It grew from simple quizzes into a full
-            product, and I worked on the product itself, not just its frontend.
+            product: the work covered the product itself, not just the frontend.
           </p>
           <ol class="path" aria-label="Product progression">
             <li>Idea</li>
@@ -231,9 +246,9 @@
             A rental platform, taken from idea to a working product.
           </p>
           <p>
-            StayBolt makes finding and renting spaces easier, and it works: real
-            people could use it. Not every project needs to become a huge
-            startup to prove you can build something real.
+            StayBolt makes finding and renting spaces easier, and it works in
+            practice. Not every project needs to become a startup to be
+            genuinely useful.
           </p>
           <figure class="shot">
             <img
@@ -438,31 +453,33 @@
         </ul>
       </section>
 
-      <!-- ========== WHAT I CAN BUILD ========== -->
+      <!-- ========== SERVICES ========== -->
       <section id="build" class="sec" data-rel="hire">
-        <p class="label">What I can build for you</p>
-        <h2 class="big sm">What can I build for you?</h2>
+        <p class="label">Services</p>
+        <h2 class="big sm">What we can build for you.</h2>
         <div class="cols">
           <div>
-            <h3>You need a website.</h3>
+            <h3>Websites and web platforms</h3>
             <p>
-              Business websites, landing pages, organization sites, portfolios.
-              Clear, fast, and yours to run.
+              Business websites, landing pages, organization sites, and
+              portfolios. Clear, fast, and yours to run.
             </p>
           </div>
           <div>
-            <h3>You have an idea.</h3>
-            <p>I'll help turn it into a real web product people can use.</p>
+            <h3>Product development</h3>
+            <p>
+              An idea, taken from concept to a real web product people can use.
+            </p>
           </div>
           <div>
-            <h3>Your workflow is manual.</h3>
+            <h3>Workflow automation</h3>
             <p>
-              Systems that replace repetitive forms, spreadsheets, and WhatsApp
+              Systems that replace repetitive forms, spreadsheets, and manual
               back-and-forth.
             </p>
           </div>
           <div>
-            <h3>You need something custom.</h3>
+            <h3>Custom software</h3>
             <p>Web apps and platforms built around your actual requirements.</p>
           </div>
         </div>
@@ -470,7 +487,7 @@
 
       <!-- ========== PROCESS ========== -->
       <section id="process" class="sec" data-rel="hire">
-        <h2 class="big sm">How I work.</h2>
+        <h2 class="big sm">How we work.</h2>
         <ol class="steps">
           <li><b>Understand</b> Figure out what actually needs to be built.</li>
           <li><b>Define</b> Turn the idea into a clear product structure.</li>
@@ -514,21 +531,27 @@
 
       <!-- ========== ABOUT ========== -->
       <section id="about" class="sec" data-rel="curious">
-        <h2 class="big sm">About.</h2>
+        <h2 class="big sm">About JelloSys.</h2>
         <p class="about">
-          I'm Jeffrey Austin, a web developer and product builder focused on
-          turning ideas into useful digital products.
+          JelloSys is built around a simple principle: technology should solve
+          meaningful problems.
         </p>
         <p class="sub">
-          I like building things from scratch, figuring out how the pieces fit
-          together, and getting the finished product in front of real people.
-          Based in Nigeria. Available for selected projects.
+          From thoughtfully designed interfaces to the systems powering modern
+          applications, every solution is approached with a focus on
+          functionality, usability, and long-term value. The goal is not simply
+          to build software, but to create digital products that make a
+          measurable difference.
+        </p>
+        <p class="sub">
+          JelloSys is founded and led by Jeffrey Austin, a web developer and
+          product builder based in Nigeria. Available for selected projects.
         </p>
       </section>
 
       <section id="care" class="sec" data-rel="curious">
         <p class="label">Product thinking</p>
-        <h2 class="big sm">Things I care about.</h2>
+        <h2 class="big sm">Things we care about.</h2>
         <ul class="care">
           <li>Useful beats impressive.</li>
           <li>A beautiful interface nobody can use is still a bad product.</li>
@@ -538,9 +561,11 @@
       </section>
 
       <section id="contact" class="sec cta" data-rel="hire">
-        <h2 class="big">Have something<br />that needs to exist?</h2>
+        <h2 class="big">Have a project<br />in mind?</h2>
         <p class="sub">
-          Tell me what you're trying to build. We can figure out the rest.
+          From early-stage ideas to established business requirements, JelloSys
+          is ready to explore how the right technology can bring your vision to
+          life.
         </p>
         <a class="btn" href="https://wa.me/2347015585397"
           >Start a conversation →</a
@@ -622,13 +647,14 @@
 
     <footer>
       <div>
-        <strong>Jeffrey Austin</strong><br />Web developer, product builder
+        <strong>JelloSys</strong><br />Software &amp; digital product
+        studio<br />Founded by Jeffrey Austin
       </div>
       <nav aria-label="Footer">
-        <a href="#work">Work</a> <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <a href="#work">Work</a> <a href="#build">Services</a>
+        <a href="#about">About</a> <a href="#contact">Contact</a>
       </nav>
-      <p>© 2026 Jeffrey Austin</p>
+      <p>© 2026 JelloSys. All rights reserved.</p>
     </footer>
     <script src="script.js?v=3"></script>
     <script src="lightbox.js?v=3"></script>

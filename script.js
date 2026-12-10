@@ -1,7 +1,7 @@
-/* Jeffrey Austin portfolio: behavior only. Content lives in index.html. */
+/* JelloSys site: behavior only. Content lives in index.html. */
 const HINTS = {
-  hire: "Client work, what I can build, and how I work come first.",
-  work: "My own products first. Open any project for the full case study.",
+  hire: "Client work, services, and how JelloSys works come first.",
+  work: "Our products first. Open any project for the full case study.",
   dev: "The stack and how things are built come first.",
   curious: "Take the full tour, top to bottom.",
 };
