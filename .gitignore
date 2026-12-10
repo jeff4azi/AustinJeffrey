@@ -1,0 +1,6 @@
+# Trae IDE generated HTML preview/share packages (not part of the site)
+.trae-html-share-packages/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
